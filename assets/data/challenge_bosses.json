@@ -1,0 +1,220 @@
+{
+  "bosses": [
+    {
+      "id": "fire_lord",
+      "name": "سيد النار",
+      "sprite": "boss_fire.png",
+      "health": 5500,
+      "moveSpeed": 150,
+      "attackSpeed": 1.2,
+      "missileSpeed": 2.5,
+      "specialAttackSpeed": 5.0,
+      "bulletSprite": "bullet_fire.png",
+      "missileSprite": "missile_fire.png",
+      "bulletDamage": 30,
+      "missileDamage": 50,
+      "attackPattern": "spiral",
+      "specialAttack": "shockwave",
+      "enrageMessage": "غضب النار!",
+      "theme": {
+        "backgroundColor": "#FF4500",
+        "starCount": 100,
+        "starColor": "#FFD700",
+        "enemies": [
+          {
+            "type": "bomber",
+            "sprite": "enemy_bomber.png",
+            "spawnRate": 1.0,
+            "probability": 0.7,
+            "properties": {
+              "health": 3,
+              "damage": 20,
+              "speed": 180,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 30
+            }
+          },
+          {
+            "type": "shooter",
+            "sprite": "enemy_shooter.png",
+            "spawnRate": 0.8,
+            "probability": 0.6,
+            "properties": {
+              "health": 2,
+              "damage": 15,
+              "speed": 150,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 30
+            }
+          },
+          {
+            "type": "elite",
+            "sprite": "enemy_elite.png",
+            "spawnRate": 0.5,
+            "probability": 0.4,
+            "properties": {
+              "health": 4,
+              "damage": 25,
+              "speed": 130,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.1,
+              "interval": 45
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ice_king",
+      "name": "ملك الجليد",
+      "sprite": "boss_ice.png",
+      "health": 6500,
+      "moveSpeed": 130,
+      "attackSpeed": 1.5,
+      "missileSpeed": 3.0,
+      "specialAttackSpeed": 5.0,
+      "bulletSprite": "bullet_ice.png",
+      "missileSprite": "missile_ice.png",
+      "bulletDamage": 35,
+      "missileDamage": 55,
+      "attackPattern": "wave",
+      "specialAttack": "teleport",
+      "enrageMessage": "عاصفة الجليد!",
+      "theme": {
+        "backgroundColor": "#1E90FF",
+        "starCount": 150,
+        "starColor": "#E0FFFF",
+        "enemies": [
+          {
+            "type": "shielder",
+            "sprite": "enemy_shielder.png",
+            "spawnRate": 1.0,
+            "probability": 0.7,
+            "properties": {
+              "health": 4,
+              "damage": 15,
+              "speed": 140,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 30
+            }
+          },
+          {
+            "type": "teleporter",
+            "sprite": "enemy_teleporter.png",
+            "spawnRate": 0.8,
+            "probability": 0.6,
+            "properties": {
+              "health": 2,
+              "damage": 20,
+              "speed": 170,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 35
+            }
+          },
+          {
+            "type": "healer",
+            "sprite": "enemy_healer.png",
+            "spawnRate": 0.5,
+            "probability": 0.4,
+            "properties": {
+              "health": 3,
+              "damage": 10,
+              "speed": 130,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.1,
+              "interval": 40
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "thunder_lord",
+      "name": "سيد الرعد",
+      "sprite": "boss_thunder.png",
+      "health": 6800,
+      "moveSpeed": 180,
+      "attackSpeed": 1.8,
+      "missileSpeed": 1.8,
+      "specialAttackSpeed": 4.5,
+      "bulletSprite": "bullet_thunder.png",
+      "missileSprite": "missile_thunder.png",
+      "bulletDamage": 40,
+      "missileDamage": 60,
+      "attackPattern": "circle",
+      "specialAttack": "summonMinions",
+      "enrageMessage": "غضب الرعد!",
+      "theme": {
+        "backgroundColor": "#9400D3",
+        "starCount": 150,
+        "starColor": "#E6E6FA",
+        "enemies": [
+          {
+            "type": "commander",
+            "sprite": "enemy_commander.png",
+            "spawnRate": 1.0,
+            "probability": 0.7,
+            "properties": {
+              "health": 5,
+              "damage": 25,
+              "speed": 140,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 30
+            }
+          },
+          {
+            "type": "splitter",
+            "sprite": "enemy_splitter.png",
+            "spawnRate": 0.8,
+            "probability": 0.6,
+            "properties": {
+              "health": 3,
+              "damage": 15,
+              "speed": 160,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.2,
+              "interval": 35
+            }
+          },
+          {
+            "type": "elite",
+            "sprite": "enemy_elite.png",
+            "spawnRate": 0.5,
+            "probability": 0.4,
+            "properties": {
+              "health": 4,
+              "damage": 20,
+              "speed": 150,
+              "bulletSprite": "bullet.png"
+            },
+            "spawnIncrease": {
+              "rate": 0.1,
+              "interval": 40
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

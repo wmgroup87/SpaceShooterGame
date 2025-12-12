@@ -1,0 +1,50 @@
+name: space_shooter_game
+description: A space shooter game using Flame and GetX.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.28.1
+  get: ^4.7.2
+  flame_audio: ^2.11.5
+  shared_preferences: ^2.5.3
+  google_mobile_ads: ^6.0.0
+  connectivity_plus: ^6.1.4
+  velocity_x: ^4.3.1
+  lottie: ^3.3.1
+  applovin_max: ^4.0.0
+  app_tracking_transparency: ^2.0.6+1
+  hive: ^2.2.3
+  crypto: ^3.0.6
+  hive_flutter: ^1.1.0
+  http: ^1.4.0
+  path_provider: ^2.1.5
+  in_app_purchase: ^3.2.3
+  upgrader: ^11.4.0
+  package_info_plus: ^8.3.0
+  url_launcher: ^6.3.2
+  flutter_animate: ^4.5.2
+  shorebird_code_push: ^1.1.4
+  firebase_remote_config: ^5.5.0
+  firebase_core: ^3.15.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.8
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/data/challenge_bosses.json

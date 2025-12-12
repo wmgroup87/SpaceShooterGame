@@ -1,0 +1,9 @@
+{
+    "zencoder.enableRepoIndexing": true,
+    "Codegeex.CommitMessage.LanguagePreference": "中文",
+    "Codegeex.CommitMessageStyle": "ConventionalCommits",
+    "Codegeex.Chat.LanguagePreference": "中文",
+    "Codegeex.Comment.LanguagePreference": "中文",
+    "Codegeex.GenerationPreference": "automatic",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
